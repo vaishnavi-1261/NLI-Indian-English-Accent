@@ -91,3 +91,11 @@ A Streamlit application that:
 ```bash
 !pip install streamlit
 streamlit run app.py
+
+## 📦 Project Files (Google Drive Submission Link)
+
+All project files including models, reports, and final ZIP are stored in Google Drive:
+
+🔗 **Google Drive URL:**  
+https://drive.google.com/drive/folders/1oyTvnw6U14p9qYKFIeWN9YCFA6YRcGN_?usp=drive_link
+
